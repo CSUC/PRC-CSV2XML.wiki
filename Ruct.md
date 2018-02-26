@@ -14,4 +14,5 @@ https://www.educacion.gob.es/ruct/home
 | 070 |  Universitat Abat Oliba CEU | 
 | 062 |  Universitat Internacional de Catalunya | 
 | 054 |  Universitat Oberta de Catalunya | 
-| 08072395 |  Valle de Hebrón Instituto de Investigación (VHIR)| 
+| 08072395 | Valle de Hebrón Instituto de Investigación (VHIR)|
+| 17015278 | Instituto Catalán de Investigación en Patrimonio Cultural (ICRPC) |
