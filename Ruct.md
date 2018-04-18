@@ -1,18 +1,2 @@
 https://www.educacion.gob.es/ruct/home
-
-| Ruct | Name | 
-|------|------|
-| 022 |  Universidad Autónoma de Barcelona | 
-| 004 |  Universidad de Barcelona | 
-| 043 |  Universidad de Girona| 
-| 044 |  Universidad de Lleida | 
-| 060 |  Universidad de Vic-Universidad Central de Catalunya | 
-| 024 |  Universidad Politécnica de Catalunya | 
-| 039 |  Universidad Pompeu Fabra | 
-| 041 |  Universidad Ramón Llull|  
-| 042 |  Universidad Rovira i Virgili | 
-| 070 |  Universitat Abat Oliba CEU | 
-| 062 |  Universitat Internacional de Catalunya | 
-| 054 |  Universitat Oberta de Catalunya | 
-| 08072395 | Valle de Hebrón Instituto de Investigación (VHIR)|
-| 17015278 | Instituto Catalán de Investigación en Patrimonio Cultural (ICRPC) |
+[ruct.json](../blob/master/PRC-CSV2XML-Core/src/main/resources/ruct.json)
