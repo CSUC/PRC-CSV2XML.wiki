@@ -4,7 +4,7 @@ Estructura del fitxer amb la informació dels Publicacions:
 | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- |
 
 * **Handle:** multivalue (separador '**||**')
-* **Tipus document:** _Journal Article, Chapter in Book, Book, Doctoral Thesis_ (case insensitive)
+* **Tipus document:** _Journal Article, Chapter in Book, Book, Phd Thesis_ (case insensitive)
 * **Data publicació:** Data Types **yyyy-MM-dd** (ISO8601)
 
 
