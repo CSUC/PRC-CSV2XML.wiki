@@ -13,4 +13,5 @@ Estructura del fitxer amb la informació dels Publicacions:
 | ID intern	| Nom | ORCID |	En cas de tesis, intervé en la seva direcció? | 
 | ------------- | --- | ----- | --------------------------------------------- |
 
+* Si s'omplen els camps Nom i ORCID  i l'investigador no està a la pestanya "Investigadors" = es crea automàticament una fitxa per a l'investigador i es fa l'enllaç.
 * **En cas de tesis, intervé en la seva direcció?:** values si/no/s/n
