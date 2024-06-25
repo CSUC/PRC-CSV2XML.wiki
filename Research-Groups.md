@@ -12,4 +12,5 @@ Estructura del fitxer amb la informació dels Research Groups:
 | Codi intern grup  | Nom investigador | ORCID | És investigador principal?  |
 | ----------------- |------------------| ------| ----------------------------|
 
+* Si s'omplen els camps Nom i ORCID  i l'investigador no està a la pestanya "Investigadors" = es crea automàticament una fitxa per a l'investigador i es fa l'enllaç.
 * **És investigador principal?:** values si/no/s/n
